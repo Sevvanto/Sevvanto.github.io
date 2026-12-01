@@ -1,0 +1,14 @@
+# ---------------------------------------------
+# SITE SETTINGS: edit the text after each colon
+# ---------------------------------------------
+theme: jekyll-theme-minimal
+
+title: Your Name
+description: Your role or tagline (e.g. Web Designer based in Cagayan de Oro)
+
+# Profile photo shown in the sidebar.
+# 1. Upload your photo into the "assets" folder (e.g. assets/me.jpg)
+# 2. Remove the "#" at the start of the next line and fix the file name
+# logo: assets/me.jpg
+
+show_downloads: false
